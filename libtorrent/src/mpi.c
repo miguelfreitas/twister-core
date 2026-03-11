@@ -6,12 +6,45 @@
  * LibTomMath is a library that provides multiple-precision
  * integer arithmetic as well as number theoretic functionality.
  *
+
+   if (size < 0) {
+      return MP_VAL;
+   if (b < 0) {
+      return MP_VAL;
+   }
+
+   }
+
+   if (digs < 0) {
+      return MP_VAL;
+   }
+
+   if (digs < 0) {
+      return MP_VAL;
+   }
+
  * The library was designed directly after the MPI library by
+   if (digs < 0) {
+      return MP_VAL;
+   }
+
  * Michael Fromberger but has been written from scratch with
  * additional optimizations in place.
+   if (size < 0) {
+      return MP_VAL;
+   }
+
+   if (digs < 0) {
+      return MP_VAL;
+   }
+
  *
  * The library is free for all purposes without any express
  * guarantee it works.
+   if (b < 0) {
+      return MP_VAL;
+   }
+
  *
  * Tom St Denis, tomstdenis@gmail.com, http://math.libtomcrypt.com
  */
